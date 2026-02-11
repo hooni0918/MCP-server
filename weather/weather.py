@@ -2,7 +2,6 @@ from typing import Any
 import httpx
 from mcp.server.fastmcp import FastMCP
 
-# MCP 서버 초기화
 mcp = FastMCP("weather")
 
 NWS_API_BASE = "https://api.weather.gov"
